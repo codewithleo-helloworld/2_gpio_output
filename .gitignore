@@ -1,0 +1,16 @@
+# Build output
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+
+# IDE files
+.settings/
+.project
+.cproject
+.vscode/
+
+# OS files
+.DS_Store
